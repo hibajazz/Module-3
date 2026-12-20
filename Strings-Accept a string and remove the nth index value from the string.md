@@ -31,12 +31,8 @@ print("Modified string:", result)
 ```
 
 ## Output
-```
-Enter a string: Python
-Enter the index to remove: 2
-Modified string: Pyhon
+<img width="1269" height="313" alt="image" src="https://github.com/user-attachments/assets/29e94b46-8fd9-48cf-8a68-71fed7ebe03a" />
 
-```
 
 ## Result
 Thus, the Python program to remove the character at a given index from a string using a user-defined function was successfully executed, and the output was verified.
