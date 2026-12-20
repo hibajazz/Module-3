@@ -27,10 +27,8 @@ for i in items:
 print("Words without 'e':", l1)
 ```
 ## Output
-```
-Words without 'e': ['goal', 'sit']
+<img width="1331" height="298" alt="image" src="https://github.com/user-attachments/assets/c77fe1cd-04b2-4f7c-8ce7-aa522ec22a7e" />
 
-```
 
 ## Result
 Thus, the Python program to filter words that do not contain the letter 'e' using the re module was successfully executed, and the output was verified.
