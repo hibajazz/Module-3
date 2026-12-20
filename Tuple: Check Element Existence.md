@@ -19,10 +19,7 @@ print("8 in tuple:", 8 in x)
 ```
 
 ## Output
-```
-'n' in tuple: True
-8 in tuple: True
+<img width="1154" height="127" alt="image" src="https://github.com/user-attachments/assets/16ecfc47-92bc-4b00-b7c5-326c75b5c7dc" />
 
-```
 ## Result
 Thus, the Python program to check the existence of elements in a tuple using the in operator was successfully executed, and the output was verified.
